@@ -1,0 +1,5 @@
+name: TreeFellerPlugin
+version: '1.0.0'
+main: com.semp.treefeller.TreeFellerPlugin
+api-version: '1.21'
+description: Shift-triggered tree feller plugin
